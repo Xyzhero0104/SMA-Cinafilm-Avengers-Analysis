@@ -1,0 +1,12 @@
+beautifulsoup4
+requests
+pandas
+numpy
+matplotlib
+seaborn
+nltk
+scikit-learn
+vaderSentiment
+wordcloud
+openpyxl
+tqdm
